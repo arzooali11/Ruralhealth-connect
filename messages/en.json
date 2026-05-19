@@ -1,0 +1,53 @@
+{
+  "Dashboard": {
+    "welcome": "Welcome to RuralHealth Connect.",
+    "tagline": "Your partner in accessible rural healthcare.",
+    "findDoctor": "Find a Doctor",
+    "findDoctorDescription": "Consult with specialists and general physicians.",
+    "checkMedicines": "Check Medicines",
+    "checkMedicinesDescription": "Find local pharmacy stock and prices.",
+    "aiSymptomChecker": "AI Symptom Checker",
+    "aiSymptomCheckerDescription": "Get potential diagnosis based on your symptoms.",
+    "bookOfflineVisit": "Book Offline Visit",
+    "bookOfflineVisitDescription": "Get a token number for an in-person doctor visit.",
+    "checkNow": "Check now",
+    "emergencyTitle": "Emergency?",
+    "emergencyDescription": "In case of a critical emergency, you can request a doctor for a home visit. This service is for urgent situations only.",
+    "emergencyButton": "Request Emergency Visit",
+    "aamAadmiClinicTitle": "Aam Aadmi Clinic",
+    "aamAadmiClinicDescription": "Find services offered at Aam Aadmi Clinics, including free doctor consultations, medicines, and tests.",
+    "exploreServices": "Explore Services"
+  },
+  "LanguageSelector": {
+    "title": "Select Your Language",
+    "description": "Please choose your preferred language to continue."
+  },
+  "NavLinks": {
+    "Dashboard": "Dashboard",
+    "Doctors": "Doctors",
+    "Medicines": "Medicines",
+    "SymptomChecker": "Symptom Checker",
+    "PatientDetails": "Patient Details",
+    "OfflineBooking": "Offline Booking",
+    "Map": "Map",
+    "Emergency": "Emergency",
+    "AamAadmiClinic": "Aam Aadmi Clinic"
+  },
+  "AamAadmiClinic": {
+    "pageTitle": "Aam Aadmi Clinic Services",
+    "pageDescription": "Access various healthcare services provided at Aam Aadmi Clinics.",
+    "doctorsTitle": "Find Doctors",
+    "doctorsDescription": "View a list of available doctors and their schedules at the clinics.",
+    "medicinesTitle": "Check Medicines",
+    "medicinesDescription": "Check the availability of essential medicines at the clinic pharmacies.",
+    "testsTitle": "Available Tests",
+    "testsDescription": "Get information about the diagnostic tests conducted at the clinics.",
+    "learnMore": "Learn More",
+    "doctorsAtClinicTitle": "Doctors at Aam Aadmi Clinic",
+    "doctorsAtClinicDescription": "Find General Physicians available for consultation at the local Aam Aadmi Clinic."
+  },
+  "OfflineBooking": {
+    "pageTitle": "Book Offline Visit",
+    "pageDescription": "Book a token number for an in-person consultation with a doctor."
+  }
+}

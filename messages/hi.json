@@ -1,0 +1,53 @@
+{
+  "Dashboard": {
+    "welcome": "रूरलहेल्थ कनेक्ट में आपका स्वागत है",
+    "tagline": "सुलभ ग्रामीण स्वास्थ्य सेवा में आपका साथी।",
+    "findDoctor": "डॉक्टर खोजें",
+    "findDoctorDescription": "विशेषज्ञों और सामान्य चिकित्सकों से परामर्श करें।",
+    "checkMedicines": "दवाएं जांचें",
+    "checkMedicinesDescription": "स्थानीय फार्मेसी स्टॉक और कीमतें खोजें।",
+    "aiSymptomChecker": "एआई लक्षण परीक्षक",
+    "aiSymptomCheckerDescription": "अपने लक्षणों के आधार पर संभावित निदान प्राप्त करें।",
+    "bookOfflineVisit": "ऑफलाइन विज़िट बुक करें",
+    "bookOfflineVisitDescription": "व्यक्तिगत डॉक्टर विज़िट के लिए एक टोकन नंबर प्राप्त करें।",
+    "checkNow": "अभी जांचें",
+    "emergencyTitle": "आपातकालीन?",
+    "emergencyDescription": "गंभीर आपात स्थिति में, आप घरेलू दौरे के लिए डॉक्टर से अनुरोध कर सकते हैं। यह सेवा केवल अत्यावश्यक स्थितियों के लिए है।",
+    "emergencyButton": "आपातकालीन दौरे का अनुरोध करें",
+    "aamAadmiClinicTitle": "आम आदमी क्लिनिक",
+    "aamAadmiClinicDescription": "आम आदमी क्लीनिक पर दी जाने वाली सेवाओं, जैसे मुफ्त डॉक्टर परामर्श, दवाएं, और परीक्षण खोजें।",
+    "exploreServices": "सेवाएं देखें"
+  },
+  "LanguageSelector": {
+    "title": "अपनी भाषा चुनें",
+    "description": "कृपया जारी रखने के लिए अपनी पसंदीदा भाषा चुनें।"
+  },
+  "NavLinks": {
+    "Dashboard": "डैशबोर्ड",
+    "Doctors": "डॉक्टर",
+    "Medicines": "दवाइयाँ",
+    "SymptomChecker": "लक्षण परीक्षक",
+    "PatientDetails": "रोगी विवरण",
+    "OfflineBooking": "ऑफलाइन बुकिंग",
+    "Map": "नक्शा",
+    "Emergency": "आपातकालीन",
+    "AamAadmiClinic": "आम आदमी क्लिनिक"
+  },
+  "AamAadmiClinic": {
+    "pageTitle": "आम आदमी क्लिनिक सेवाएं",
+    "pageDescription": "आम आदमी क्लीनिक में प्रदान की जाने वाली विभिन्न स्वास्थ्य सेवाओं तक पहुँचें।",
+    "doctorsTitle": "डॉक्टर खोजें",
+    "doctorsDescription": "क्लीनिक पर उपलब्ध डॉक्टरों और उनके शेड्यूल की सूची देखें।",
+    "medicinesTitle": "दवाएं जांचें",
+    "medicinesDescription": "क्लिनिक फार्मेसियों में आवश्यक दवाओं की उपलब्धता की जांच करें।",
+    "testsTitle": "उपलब्ध परीक्षण",
+    "testsDescription": "क्लीनिक में किए जाने वाले नैदानिक ​​परीक्षणों के बारे में जानकारी प्राप्त करें।",
+    "learnMore": "और जानें",
+    "doctorsAtClinicTitle": "आम आदमी क्लिनिक में डॉक्टर",
+    "doctorsAtClinicDescription": "स्थानीय आम आदमी क्लिनिक में परामर्श के लिए उपलब्ध सामान्य चिकित्सकों को खोजें।"
+  },
+  "OfflineBooking": {
+    "pageTitle": "ऑफलाइन विज़िट बुक करें",
+    "pageDescription": "किसी डॉक्टर से व्यक्तिगत परामर्श के लिए टोकन नंबर बुक करें।"
+  }
+}
