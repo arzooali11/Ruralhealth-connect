@@ -2,20 +2,20 @@
   "Dashboard": {
     "welcome": "Welcome to RuralHealth Connect.",
     "tagline": "Your partner in accessible rural healthcare.",
-    "findDoctor": "Find a Doctor",
-    "findDoctorDescription": "Consult with specialists and general physicians.",
     "checkMedicines": "Check Medicines",
     "checkMedicinesDescription": "Find local pharmacy stock and prices.",
     "aiSymptomChecker": "AI Symptom Checker",
-    "aiSymptomCheckerDescription": "Get potential diagnosis based on your symptoms.",
-    "bookOfflineVisit": "Book Offline Visit",
-    "bookOfflineVisitDescription": "Get a token number for an in-person doctor visit.",
+    "aiSymptomCheckerDescription": "Enter symptoms and get possible conditions, care guidance, and prevention steps.",
+    "aiImageAnalysis": "AI Image-Based Health Analysis",
+    "aiImageAnalysisDescription": "Upload visible symptoms like redness, swelling, rashes, or wounds for AI guidance.",
+    "healthRecommendations": "Health Recommendations",
+    "healthRecommendationsDescription": "Receive basic treatment guidance, next steps, and safety warnings.",
+    "earlyHealthAwareness": "Early Health Awareness",
+    "earlyHealthAwarenessDescription": "Spot warning signs early and learn preventive healthcare measures.",
+    "earlyHealthAwarenessDashboard": "Use AI checks early for awareness, prevention, and timely care decisions. Seek emergency help immediately for severe symptoms.",
     "checkNow": "Check now",
-    "emergencyTitle": "Emergency?",
-    "emergencyDescription": "In case of a critical emergency, you can request a doctor for a home visit. This service is for urgent situations only.",
-    "emergencyButton": "Request Emergency Visit",
     "aamAadmiClinicTitle": "Aam Aadmi Clinic",
-    "aamAadmiClinicDescription": "Find services offered at Aam Aadmi Clinics, including free doctor consultations, medicines, and tests.",
+    "aamAadmiClinicDescription": "Find services offered at Aam Aadmi Clinics, including medicines, tests, and local care information.",
     "exploreServices": "Explore Services"
   },
   "LanguageSelector": {
@@ -24,30 +24,24 @@
   },
   "NavLinks": {
     "Dashboard": "Dashboard",
-    "Doctors": "Doctors",
+    "AIHealthAnalysis": "AI Health Analysis",
     "Medicines": "Medicines",
-    "SymptomChecker": "Symptom Checker",
     "PatientDetails": "Patient Details",
-    "OfflineBooking": "Offline Booking",
     "Map": "Map",
     "Emergency": "Emergency",
     "AamAadmiClinic": "Aam Aadmi Clinic"
   },
   "AamAadmiClinic": {
     "pageTitle": "Aam Aadmi Clinic Services",
-    "pageDescription": "Access various healthcare services provided at Aam Aadmi Clinics.",
-    "doctorsTitle": "Find Doctors",
-    "doctorsDescription": "View a list of available doctors and their schedules at the clinics.",
+    "pageDescription": "Access healthcare services and local clinic information.",
+    "doctorsTitle": "Doctor Directory",
+    "doctorsDescription": "View doctor information and clinic schedules.",
     "medicinesTitle": "Check Medicines",
     "medicinesDescription": "Check the availability of essential medicines at the clinic pharmacies.",
     "testsTitle": "Available Tests",
     "testsDescription": "Get information about the diagnostic tests conducted at the clinics.",
     "learnMore": "Learn More",
     "doctorsAtClinicTitle": "Doctors at Aam Aadmi Clinic",
-    "doctorsAtClinicDescription": "Find General Physicians available for consultation at the local Aam Aadmi Clinic."
-  },
-  "OfflineBooking": {
-    "pageTitle": "Book Offline Visit",
-    "pageDescription": "Book a token number for an in-person consultation with a doctor."
+    "doctorsAtClinicDescription": "Find General Physician information and schedules at the local Aam Aadmi Clinic."
   }
 }

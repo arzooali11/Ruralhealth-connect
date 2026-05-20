@@ -10,7 +10,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
-import { Menu, HeartPulse, User } from "lucide-react";
+import { Menu, User } from "lucide-react";
 import { NavLinks } from "@/components/site-sidebar";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -25,6 +25,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Image from "next/image";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 function UserNav() {
   return (
@@ -94,7 +95,14 @@ export function SiteHeader() {
                         className="flex items-center gap-2 font-bold"
                         onClick={() => setIsSheetOpen(false)}
                     >
-                      <Image src="/logo.png" alt="NabhaCare Logo" width={140} height={40} />
+                      <Image
+                        src="/logo.png"
+                        alt="RuralHealth Connect Logo"
+                        width={30}
+                        height={30}
+                        className="h-12 w-12 object-contain"
+                        priority
+                      />
                     </Link>
                     </SheetTitle>
                 </SheetHeader>
@@ -106,7 +114,8 @@ export function SiteHeader() {
           </div>
         </div>
         
-        <div className="flex flex-1 items-center justify-end">
+        <div className="flex flex-1 items-center justify-end gap-2">
+          <ThemeToggle />
           <UserNav />
         </div>
       </div>

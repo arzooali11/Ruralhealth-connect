@@ -15,8 +15,8 @@ const mockPrescription = {
   patientName: "John Doe",
   doctorName: "Dr. Md Rashib Nasim",
   doctorSpecialization: "Cardiologist",
-  consultationDates: [
-    { label: "First Consultation", date: "2024-07-15" },
+  careDates: [
+    { label: "First Visit", date: "2024-07-15" },
     { label: "Follow-up", date: "2024-07-22" },
     { label: "Check-up", date: "2024-08-05" },
   ],
@@ -111,7 +111,7 @@ export default function PatientDetailsPage() {
         <div className="space-y-6">
           <Card className="transition-transform hover:scale-105 hover:shadow-neon-primary">
             <CardHeader>
-              <CardTitle>Consultation Details</CardTitle>
+              <CardTitle>Care Details</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                <div className="flex items-center gap-3">
@@ -124,7 +124,7 @@ export default function PatientDetailsPage() {
                <div className="flex items-center gap-3">
                   <Stethoscope className="h-5 w-5 text-primary" />
                   <div>
-                    <p className="text-muted-foreground">Consulting Doctor</p>
+                    <p className="text-muted-foreground">Care Provider</p>
                     <p className="font-semibold">{prescriptionDetails.doctorName}</p>
                     <p className="text-xs text-muted-foreground">{prescriptionDetails.doctorSpecialization}</p>
                   </div>
@@ -132,12 +132,12 @@ export default function PatientDetailsPage() {
                <div className="flex items-start gap-3">
                   <Calendar className="h-5 w-5 text-primary mt-1" />
                   <div>
-                    <p className="text-muted-foreground">Consultation History</p>
+                    <p className="text-muted-foreground">Care History</p>
                     <ul className="font-semibold space-y-1">
-                      {prescriptionDetails.consultationDates.map(consultation => (
-                        <li key={consultation.date} className="flex items-center gap-2">
-                            <span>{consultation.label}:</span>
-                            <span>{consultation.date}</span>
+                      {prescriptionDetails.careDates.map(care => (
+                        <li key={care.date} className="flex items-center gap-2">
+                            <span>{care.label}:</span>
+                            <span>{care.date}</span>
                         </li>
                       ))}
                     </ul>

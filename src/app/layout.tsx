@@ -1,8 +1,8 @@
 import { cn } from "@/lib/utils";
 
-export default function RootLayout({children, params: {locale}}: {children: React.ReactNode, params: {locale: string}}) {
+export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

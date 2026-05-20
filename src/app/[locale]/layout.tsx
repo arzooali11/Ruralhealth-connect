@@ -9,17 +9,18 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages} from 'next-intl/server';
 
 export const metadata: Metadata = {
-  title: "NabhaCare Connect",
+  title: "RuralHealth Connect",
   description: "Telemedicine Access for Rural Healthcare in Nabha.",
 };
 
 export default async function LocaleLayout({
   children,
-  params: {locale}
+  params
 }: {
   children: React.ReactNode;
-  params: {locale: string};
+  params: Promise<{locale: string}>;
 }) {
+  await params;
   const messages = await getMessages();
 
   return (

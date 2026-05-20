@@ -7,16 +7,11 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import {
   LayoutDashboard,
-  Stethoscope,
   Pill,
   Sparkles,
   Siren,
-  HeartPulse,
   User,
   Hospital,
-  ArrowLeft,
-  ArrowRight,
-  CalendarCheck,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Image from 'next/image';
@@ -28,11 +23,9 @@ export function NavLinks({ onLinkClick }: { onLinkClick?: () => void }) {
   const links = [
     { name: t("Dashboard"), href: "/", icon: LayoutDashboard },
     { name: t("AamAadmiClinic"), href: "/aam-aadmi-clinic", icon: Hospital },
-    { name: t("Doctors"), href: "/doctors", icon: Stethoscope },
+    { name: t("AIHealthAnalysis"), href: "/symptom-checker", icon: Sparkles },
     { name: t("Medicines"), href: "/medicines", icon: Pill },
-    { name: t("SymptomChecker"), href: "/symptom-checker", icon: Sparkles },
     { name: t("PatientDetails"), href: "/patient-details", icon: User },
-    { name: t("OfflineBooking"), href: "/offline-booking", icon: CalendarCheck },
     { name: t("Emergency"), href: "/emergency", icon: Siren },
   ];
 
@@ -74,7 +67,14 @@ export function SiteSidebar() {
     <aside className="fixed top-0 left-0 z-50 hidden h-screen w-48 flex-col border-r bg-background md:flex">
       <div className="flex h-16 items-center border-b px-4 justify-start">
         <Link href={`/${locale}`} className="flex items-center gap-2 font-bold">
-          <Image src="/logo.png" alt="NabhaCare Logo" width={140} height={40} />
+          <Image
+            src="/logo.png"
+            alt="RuralHealth Connect Logo"
+            width={48}
+            height={48}
+            className="h-12 w-12 object-contain"
+            priority
+          />
         </Link>
       </div>
       <nav className="flex-1 space-y-2 p-4">

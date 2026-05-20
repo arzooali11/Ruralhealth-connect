@@ -8,6 +8,7 @@ const withIntl = createWithIntlPlugin();
 
 const nextConfig: NextConfig = {
   /* config options here */
+  outputFileTracingRoot: process.cwd(),
   typescript: {
     ignoreBuildErrors: true,
   },

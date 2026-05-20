@@ -1,9 +1,9 @@
-# **App Name**: NabhaCare Connect
+# **App Name**: RuralHealth Connect
 
 ## Core Features:
 
 - Doctor Directory: List doctors from available hospitals with their specializations and schedules, ordering available doctors first.
-- Video Consultation: Enable multilingual video consultations with doctors for remote checkups.
+- AI Health Analysis: Provide symptom and visible-condition analysis with healthcare recommendations and prevention guidance.
 - Offline Health Records: Securely store and access digital health records offline.
 - Medicine Availability: Provide real-time updates on medicine availability, price, remaining quantity and usage at local pharmacies.
 - Medicine Stock Alerts: Alert users when out-of-stock medicines are back in stock with a notification bell.
